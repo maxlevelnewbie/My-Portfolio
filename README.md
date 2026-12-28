@@ -1,80 +1,73 @@
-# Kunal Bawane — Personal Portfolio
+<div align="center">
+  <img src="static/profile-photo.jpg" width="144" height="144" alt="Kunal Narayan Bawane" />
 
-A responsive personal portfolio built with **Python Flask**, Jinja, HTML, CSS and vanilla JavaScript.
+  <h1>Kunal Bawane | Portfolio</h1>
+
+  <p>Personal portfolio of a Computer Science and Engineering student at Parul University.</p>
+
+  <p>
+    <a href="https://github.com/maxlevelnewbie">GitHub</a> ·
+    <a href="https://www.linkedin.com/in/kunal-narayan-bawane/">LinkedIn</a>
+  </p>
+</div>
+
+## Overview
+
+A responsive, single-page portfolio built with Flask and Jinja. It presents my profile, technical skills, selected projects, education and contact links in a blue-and-ivory design.
+
+## Features
+
+- Profile introduction with a portrait
+- Technology badges with icons loaded from Iconify
+- Project cards with technology stacks and GitHub links
+- Education and contact sections
+- Responsive navigation for smaller screens
+- Keyboard focus styles and a skip link
+- Optional resume link when a PDF is available
+
+## Selected projects
+
+| Project | Focus |
+| --- | --- |
+| My-Portfolio | This Flask-based portfolio |
+| [AI-PARAKH](https://github.com/maxlevelnewbie/AI-PARAKH) | Adaptive assessment platform |
+| [Travel-Loop](https://github.com/maxlevelnewbie/Travel-Loop) | Multi-city travel planning |
+| [Codefolio](https://github.com/maxlevelnewbie/Codefolio) | Competitive programming solutions |
+
+## Technology
+
+| Area | Tools |
+| --- | --- |
+| Backend | Python, Flask, Jinja |
+| Frontend | HTML, CSS, JavaScript |
+| Icons | Devicon and Lucide through Iconify |
+| Testing | pytest |
+| Deployment | Gunicorn, Procfile |
+
+## Project structure
+
+~~~text
+app.py                   Flask application and portfolio content
+templates/               Page and reusable badge templates
+static/css/              Responsive styles
+static/js/               Navigation and footer behavior
+static/profile-photo.jpg Profile portrait
+tests/                   Flask and template tests
+documentation/           Academic and technical notes
+~~~
+
+## Development reference
+
+| Task | Command |
+| --- | --- |
+| Install dependencies | `pip install -r requirements.txt` |
+| Run locally | `python app.py` |
+| Install test dependencies | `pip install -r requirements-dev.txt` |
+| Run tests | `python -m pytest` |
+| Production server | `gunicorn app:app` |
+
+The local site runs at [127.0.0.1:5000](http://127.0.0.1:5000). Technology icons require internet access to Iconify.
+
+## Design credit
 
 Design polish follows [Unslop by Damir Sokolovsky](https://heydamir.design/unslop), licensed under CC BY 4.0.
-
-## 1. Run locally
-
-1. Install Python 3.10 or newer.
-2. Open a terminal in this project folder.
-3. Create and activate a virtual environment:
-
-   **Windows**
-   ```bash
-   py -m venv .venv
-   .venv\Scripts\activate
-   ```
-
-   **macOS / Linux**
-   ```bash
-   python3 -m venv .venv
-   source .venv/bin/activate
-   ```
-
-4. Install dependencies and start Flask:
-
-   ```bash
-   pip install -r requirements.txt
-   python app.py
-   ```
-
-5. Visit http://127.0.0.1:5000
-
-## 2. Personalize before submission
-
-Open `app.py` and update:
-- `PROFILE`: your introduction, location and education details.
-- `PROJECTS`: the portfolio itself is featured. Add other projects you actually built, with their links when available.
-- `EDUCATION`: add school/college dates, expected graduation and relevant coursework.
-- `ACHIEVEMENTS`: replace the sample line with genuine achievements or remove the section.
-
-Add your CV as `static/files/resume.pdf`. The resume link appears automatically when the file exists.
-
-## Development tests
-
-```bash
-pip install -r requirements-dev.txt
-python -m pytest
-```
-
-## 3. Deploy online (Render)
-
-1. Create a GitHub repository and push this project.
-2. Sign in to Render and choose **New → Web Service**.
-3. Connect your GitHub repository.
-4. Set:
-   - Build command: `pip install -r requirements.txt`
-   - Start command: `gunicorn app:app`
-5. Choose the free/available instance option shown in your Render account and deploy.
-6. Open the generated `https://...onrender.com` URL and test every link.
-
-The `Procfile` is also included for platforms that use it.
-
-## 4. Important checks
-
-- Replace all sample project and achievement text.
-- Upload your own resume PDF.
-- Check your email, GitHub and LinkedIn links.
-- Test the hosted website on a phone and a laptop.
-- Do not publish private contact information you do not want public.
-
-## 5. Viva preparation
-
-Be ready to explain:
-- `Flask(__name__)`: creates the Flask application.
-- `@app.route("/")`: maps the home URL to the `home()` function.
-- `render_template()`: renders the Jinja HTML template and passes Python data into it.
-- `static/`: stores CSS, JavaScript and downloadable files.
-- `requirements.txt`: lists Python packages needed for deployment.
-- Gunicorn: production WSGI server used to run the Flask app.
