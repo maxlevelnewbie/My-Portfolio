@@ -16,6 +16,7 @@ PROFILE = {
         "projects that turn ideas into useful digital experiences."
     ),
     "email": "kunalnarayanabawane@gmail.com",
+    "mobile": "+91 84597 67692",
     "github": "https://github.com/maxlevelnewbie",
     "linkedin": "https://www.linkedin.com/in/kunal-narayan-bawane/",
     "college": "Parul University",
@@ -56,7 +57,6 @@ SKILL_ICONS = {
     "Bash": "devicon/bash",
     "vs code": "devicon/vscode",
     "Linux": "devicon/linux",
-    "Copilot": "devicon/copilot",
 
 }
 
