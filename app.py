@@ -16,6 +16,7 @@ PROFILE = {
         "projects that turn ideas into useful digital experiences."
     ),
     "email": "kunalnarayanabawane@gmail.com",
+    "mobile": "+91 84597 67692",
     "github": "https://github.com/maxlevelnewbie",
     "linkedin": "https://www.linkedin.com/in/kunal-narayan-bawane/",
     "college": "Parul University",
@@ -56,7 +57,6 @@ SKILL_ICONS = {
     "Bash": "devicon/bash",
     "vs code": "devicon/vscode",
     "Linux": "devicon/linux",
-    "Copilot": "devicon/copilot",
 
 }
 
@@ -80,15 +80,6 @@ PROJECTS = [
     },
     {
         "number": "03",
-        "name": "Travel-Loop",
-        "type": "Hackathon Project · Travel",
-        "description": "A personalized, modern travel planning platform for creating, managing, and sharing multi-city itineraries with smart budgeting, activity planning, and packing checklists.",
-        "stack": ["React", "Next.js", "Prisma", "Tailwind CSS", "TypeScript", "PostgreSQL"],
-        "url": "https://github.com/maxlevelnewbie/Travel-Loop",
-
-    },
-    {
-        "number": "04",
         "name": "Codefolio",
         "type": "Achievement Record· Coding",
         "description": "Contains my solutions to coding problems from various competitive programming platforms and coding practice websites. I use it to track my problem-solving journey, improve my programming skills, and maintain a collection of solutions across different programming languages.",
